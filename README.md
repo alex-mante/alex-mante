@@ -10,7 +10,7 @@ Modern Workplace & Azure engineer based in Sydney, with 15+ years in IT. I work 
 ## Featured projects
 
 - [intune-remediation-toolkit](https://github.com/alex-mante/intune-remediation-toolkit): Intune Proactive Remediation script pairs for BitLocker compliance, local admin audit and Windows Update health, safe by default.
-- [azure-bicep-landing-zone](https://github.com/alex-mante/azure-bicep-landing-zone): Bicep hub-and-spoke landing zone starter with NSGs, Log Analytics and a hardened Key Vault, previewed with what-if before deploy.
+- [azure-bicep-network-baseline](https://github.com/alex-mante/azure-bicep-network-baseline): Bicep hub-and-spoke secure network baseline for one resource group, with NSGs, Log Analytics and a Key Vault that denies public access by default, previewed with what-if before deploy.
 - [entra-zero-trust-audit](https://github.com/alex-mante/entra-zero-trust-audit): Read-only Microsoft Graph PowerShell audit of MFA registration, legacy authentication, Conditional Access and privileged roles/PIM.
 
 ## Tech
