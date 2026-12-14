@@ -1,6 +1,6 @@
 # Hi, I'm Alex Mante 👋
 
-Senior Modern Workplace & Azure Systems Engineer based in Sydney, with 15+ years in IT. I work across Microsoft 365, Intune, Entra ID, Azure infrastructure and security.
+Modern Workplace & Azure engineer based in Sydney, with 15+ years in IT. I work across Microsoft 365, Intune, Entra ID, Azure infrastructure and security.
 
 ## Currently
 
